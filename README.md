@@ -1,3 +1,3 @@
-### secret book collection
+### secret archives
 
-books 🤓🤓🤓
+a few books and resources 🤓🤓🤓
